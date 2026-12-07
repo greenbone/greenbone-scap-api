@@ -28,7 +28,7 @@ python = "^3.11"
 shtab = ">=1.6.5"
 greenbone-scap = ">=0.1,<1.1"
 fastapi = ">=0.110,<0.166"
-uvicorn = { extras = ["standard"], version = ">=0.29,<0.55" }
+uvicorn = { extras = ["standard"], version = ">=0.29,<0.56" }
 
 [tool.poetry.group.dev.dependencies]
 pontos = ">=22.10.0"
